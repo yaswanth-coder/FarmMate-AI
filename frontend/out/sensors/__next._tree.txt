@@ -1,0 +1,5 @@
+:HL["/_next/static/css/a91a02b56e47091f.css","style"]
+:HL["/_next/static/css/48eac906afc9c4f9.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"slug","t":"oc","k":"sensors","s":["_not-found","_global-error"]},"h":96,"c":"$Q2"}]]
+0:{"b":"TBF9G1NzEa6AeOmSvB9Ao","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

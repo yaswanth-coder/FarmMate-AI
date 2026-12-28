@@ -1,0 +1,32 @@
+services:
+  db:
+    image: postgis/postgis:16-3.5
+    environment:
+      POSTGRES_DB: farmmate
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set the database administrator password}
+      FARM_PASSWORD: ${FARM_PASSWORD:?Set a different URL-safe password for the app role}
+    volumes:
+      - farmdb:/var/lib/postgresql/data
+      - ./docker/20-farmmate.sql:/docker-entrypoint-initdb.d/20-farmmate.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -h 127.0.0.1 -U postgres -d farmmate"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  app:
+    build: .
+    env_file:
+      - backend/.env
+    environment:
+      DATABASE_URL: postgresql+psycopg://farmmate:${FARM_PASSWORD}@db:5432/farmmate
+      FM_DATA: /app/backend/private
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - private:/app/backend/private
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  farmdb:
+  private:

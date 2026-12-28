@@ -1,0 +1,34 @@
+Simulated GPS allow and deny passed
+Found Tirupati 13.63164, 79.42317
+Found Sangareddy 17.86843, 77.82272
+Map tiles OK
+Satellite tiles OK
+Photo and task linked to saved field
+Profile persisted
+Page OK home
+Page OK satellite
+Page OK farms
+Page OK doctor
+Page OK weather
+Page OK tasks
+Page OK season
+Page OK soil
+Page OK irrigation
+Page OK harvest
+Page OK market
+Page OK finance
+Page OK inventory
+Page OK equipment
+Page OK livestock
+Page OK sensors
+Page OK reports
+Page OK copilot
+Page OK community
+Page OK listing
+Page OK expert
+Page OK settings
+Page OK notifications
+Draft reconnect OK
+Page errors []
+Account switch and sign-in OK
+Journey passed

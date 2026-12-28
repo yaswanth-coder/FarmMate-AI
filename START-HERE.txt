@@ -1,0 +1,32 @@
+FarmMate AI  |  Windows quick start
+
+Phone and website: https://farmmate-ai-fields.lovable.app/
+The website has a separate database. Read RELEASE.md for test coverage and limitations.
+
+1. Extract the whole ZIP to a short, writable folder such as C:\FarmMate.
+2. Install 64-bit Python 3.12 or 3.13 from https://www.python.org/downloads/windows/
+   Include pip and the Python launcher. Enable Add Python to PATH.
+3. Double-click Start-FarmMate.cmd. Stay online while packages install the first time.
+4. Leave the terminal open. Visit http://127.0.0.1:8000 if the browser does not open.
+5. Click Create account. Use an email and a password at least 10 characters long.
+6. Add farm, search for a village and select it. Save farm, then choose Add field.
+   Select Draw field, place the corners, switch to Satellite and Save field.
+7. Under My farms press Select next to the field. Try Add task or Crop Doctor.
+
+Press Ctrl+C to stop. Restart the same way. Your local records remain in backend\private.
+No paid key is required to try the main flow. Local email links are in backend\private\mailbox.txt.
+Keep that folder private. Do not share a copy that contains your records.
+
+Crop Doctor screens tomato, potato and bell pepper leaves for possible matches.
+Always confirm a suspected problem with a local agricultural adviser before treatment.
+
+Optional weather and location search
+Run python setup_apis.py in the same folder as start.py, then restart FarmMate.
+The two prompts hide your keys. Blank input keeps the existing value.
+Never share backend\.env or include it in a ZIP.
+Website credentials are separate. In Lovable choose More > Secrets > Add secret.
+Save WEATHERAPI_KEY and GOOGLE_GEOCODING_API_KEY and publish again.
+Sign in to FarmMate and open Weather to test the new services.
+
+README.md has optional connections and PowerShell commands.
+BUILD_STATUS.md shows verified features, limitations and remaining work.

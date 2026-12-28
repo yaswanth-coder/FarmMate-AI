@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "FarmMate AI",
+  "short_name": "FarmMate",
+  "description": "Map fields, plan farm tasks and keep crop records.",
+  "scope": "/",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8f2",
+  "theme_color": "#164933",
+  "icons": [
+    {
+      "src": "/seed-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/seed-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "My farms",
+      "url": "/farms/"
+    },
+    {
+      "name": "Crop Doctor",
+      "url": "/doctor/"
+    }
+  ]
+}

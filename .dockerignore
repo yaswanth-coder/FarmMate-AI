@@ -1,0 +1,15 @@
+**
+!Dockerfile
+!frontend/
+frontend/*
+!frontend/out/
+!frontend/out/**
+!backend/
+!backend/**
+backend/.env*
+backend/private/
+**/__pycache__/
+**/.pytest_cache/
+**/*.db
+**/*.log
+**/*.pyc
