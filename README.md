@@ -166,3 +166,4 @@ To use an existing PostgreSQL/PostGIS database, set `DATABASE_URL` in `backend/.
 - **Stale UI after updates:** Bump/reload after rebuilding `frontend/out`; FarmMate's service worker (`frontend/public/sw.js`) evicts old caches automatically on activation.
 - **Windows PowerShell `npm` script error:** Use `npm.cmd` instead of `npm` if script execution policy blocks `npm.ps1`.
 - **Google Maps / Geocoding `REQUEST_DENIED`:** Ensure Billing, Maps JavaScript API, and Geocoding API are enabled on the Google Cloud project for your `GOOGLE_MAPS_API_KEY`; otherwise FarmMate falls back to Leaflet/OSM and Nominatim automatically.
+
